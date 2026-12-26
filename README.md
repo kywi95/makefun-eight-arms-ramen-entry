@@ -1,8 +1,8 @@
 # Eight Arms, Zero Waiting — One Octopus Runs the Whole Ramen Counter 🐙🍜
 
-![Bounty](https://img.shields.io/badge/bounty-u--bryanphan--eight--arms--one--ramen--pot--918097a0-orange)
-![Entry](https://img.shields.io/badge/rank-kywi95%2Fmakefun--eight--arms--ramen--entry-blue)
-![Reward](https://img.shields.io/badge/reward-%242.01%20%2F%2010-green)
+![make.fun](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0.svg)
+![rank](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0/kywi95/makefun-eight-arms-ramen-entry/rank.svg)
+![reward](https://make.fun/badge/u-bryanphan-eight-arms-one-ramen-pot-918097a0/kywi95/makefun-eight-arms-ramen-entry/reward.svg)
 
 Bounty: [Eight Arms, One Ramen Pot](https://make.fun/bounty/u-bryanphan-eight-arms-one-ramen-pot-918097a0)
 
